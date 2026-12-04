@@ -41,9 +41,9 @@
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 6h14M2 12h14"/></svg>
       </button>
       <nav id="nav" class="nav" aria-label="Primary">
-        <a href="#about">01 About</a>
-        <a href="#experience">02 Experience</a>
-        <a href="#projects">03 Projects</a>
+        <a href="#made">01 Things I made</a>
+        <a href="#about">02 About</a>
+        <a href="#experience">03 Experience</a>
         <a href="#contact">04 Contact</a>
         <a href="lab/" class="lab-link">Lab
           <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5"/></svg>
@@ -53,63 +53,177 @@
   </header>
 
   <main id="main">
-    <!-- Hero -->
+    <!-- Hero: the receipt -->
     <section id="top" class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">SOLUTIONS ENGINEER · CLOUD DATA MIGRATION · FULL-STACK — CHARLOTTE, NC</p>
-          <h1>Cloud migrations at terabyte scale. <span>Full-stack apps on the side.</span></h1>
-          <p class="hero-lede">I work between Customer Success and Engineering at Tranquility, an AI SaaS platform for law-enforcement and public-safety agencies — tenant onboarding, cloud data migration and sync, release regression and production triage. On the side I build and ship full-stack apps with TypeScript, React, Next.js, Python and .NET.</p>
+          <p class="eyebrow">CHARLOTTE, NC · SOLUTIONS ENGINEER</p>
+          <h1>Fahim Alam,<br /><span>itemized.</span></h1>
+          <p class="hero-lede">At work I move big piles of data without losing a file. After hours I build small, useful things.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="mailto:fahimalam.work@gmail.com">Get in touch</a>
-            <a class="btn btn-ghost" href="assets/Fahim_Alam_Resume.pdf" download>Résumé (PDF)</a>
+            <a class="btn btn-primary" href="mailto:fahimalam.work@gmail.com">Say hi</a>
+            <a class="btn btn-ghost" href="#made">See the 13 things ↓</a>
           </div>
         </div>
 
-        <aside class="manifest" aria-label="Largest tenant migration, by the numbers">
-          <div class="manifest-head"><span>MANIFEST — TENANT MIGRATION</span><span class="ok">● COMPLETE</span></div>
-          <div class="manifest-body">
-            <div class="manifest-big"><span data-count="1.07" data-decimals="2">1.07</span><small> TB</small></div>
-            <div class="bar" aria-hidden="true"><div class="bar-fill"></div></div>
-            <div class="manifest-sub"><span><span data-count="88290">88,290</span> / 88,290 files</span><span>3 sources</span></div>
+        <div class="receipt-stage">
+          <div class="receipt-slot" aria-hidden="true"></div>
+          <div class="receipt" role="group" aria-label="Fahim Alam, by the numbers">
+            <p class="r-head">GANJAAM.COM</p>
+            <p class="r-head">RECEIPT · NO. 2026</p>
+            <ul>
+              <li class="r-line" style="--i:0"><span>Years in software</span><span class="r-dots" aria-hidden="true"></span><span>~5</span></li>
+              <li class="r-line" style="--i:1"><span>Data moved, one go</span><span class="r-dots" aria-hidden="true"></span><span>1.07 TB</span></li>
+              <li class="r-line" style="--i:2"><span>Files in that move</span><span class="r-dots" aria-hidden="true"></span><span>88,290</span></li>
+              <li class="r-line" style="--i:3"><span>Files lost</span><span class="r-dots" aria-hidden="true"></span><span>0</span></li>
+              <li class="r-line" style="--i:4"><span>Agencies set up</span><span class="r-dots" aria-hidden="true"></span><span>25+</span></li>
+              <li class="r-line" style="--i:5"><span>Self-running tests</span><span class="r-dots" aria-hidden="true"></span><span>300+</span></li>
+              <li class="r-line" style="--i:6"><span>Things shipped</span><span class="r-dots" aria-hidden="true"></span><span>13</span></li>
+              <li class="r-line" style="--i:7"><span>Photographer</span><span class="r-dots" aria-hidden="true"></span><span>yes</span></li>
+            </ul>
+            <p class="r-total"><span>TOTAL</span><span>1 curious engineer</span></p>
+            <div class="r-bars" aria-hidden="true"></div>
+            <p class="r-foot">THANKS FOR STOPPING BY</p>
           </div>
-          <dl>
-            <div><dt>Discrepancies</dt><dd>0</dd></div>
-            <div><dt>Tenants migrated</dt><dd>12</dd></div>
-            <div><dt>Largest delta sync</dt><dd>669 GiB · 0 errors</dd></div>
-            <div><dt>Agency tenants provisioned</dt><dd>25+</dd></div>
-          </dl>
-        </aside>
+          <button type="button" class="receipt-again">Print again ↻</button>
+        </div>
       </div>
     </section>
 
-    <!-- About + skills -->
+    <!-- Things I made -->
+    <section id="made" class="section">
+      <div class="wrap section-inner">
+        <div class="section-head">
+          <div>
+            <p class="section-label" style="margin-bottom: 20px">01 — Things I made</p>
+            <h2 class="section-title">Line items.</h2>
+          </div>
+          <a class="underline-link" href="lab/">The full story of each, in the Lab →</a>
+        </div>
+        <ol class="tiles">
+          <li class="tile" style="--i:0">
+            <a href="https://bandartrade.com" target="_blank" rel="noopener">
+              <img src="assets/shots/bandartrade.jpg" alt="" width="1200" height="750" loading="eager" decoding="async" />
+              <span class="tile-cap"><span class="tile-no">01</span><span class="tile-name">BandarTrade</span><span class="tile-tag">App</span></span>
+              <span class="tile-line">Type a shipping request, get a price in seconds.</span>
+            </a>
+          </li>
+          <li class="tile" style="--i:1">
+            <a href="https://three-js-brainstorm.vercel.app" target="_blank" rel="noopener">
+              <img src="assets/shots/night-walker.jpg" alt="" width="1200" height="750" loading="eager" decoding="async" />
+              <span class="tile-cap"><span class="tile-no">02</span><span class="tile-name">Night Walker NYC</span><span class="tile-tag">Game</span></span>
+              <span class="tile-line">Wander a cartoon New York in your browser.</span>
+            </a>
+          </li>
+          <li class="tile" style="--i:2">
+            <a href="https://animafy-ai.vercel.app" target="_blank" rel="noopener">
+              <img src="assets/shots/anima-fy.jpg" alt="" width="1200" height="750" loading="eager" decoding="async" />
+              <span class="tile-cap"><span class="tile-no">03</span><span class="tile-name">Anima-Fy</span><span class="tile-tag">App</span></span>
+              <span class="tile-line">Turns a public company’s filings into an auditor’s to-do list.</span>
+            </a>
+          </li>
+          <li class="tile" style="--i:3">
+            <a href="https://hololandbd.com" target="_blank" rel="noopener">
+              <img src="assets/shots/hololand.jpg" alt="" width="1200" height="750" loading="eager" decoding="async" />
+              <span class="tile-cap"><span class="tile-no">04</span><span class="tile-name">Hololand</span><span class="tile-tag">Client</span></span>
+              <span class="tile-line">A clothing brand with a 3D lookbook and an AI stylist.</span>
+            </a>
+          </li>
+          <li class="tile" style="--i:4">
+            <a href="https://www.nearcoffee.space" target="_blank" rel="noopener">
+              <img src="assets/shots/near-coffee.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" />
+              <span class="tile-cap"><span class="tile-no">05</span><span class="tile-name">NearCoffee</span><span class="tile-tag">Experiment</span></span>
+              <span class="tile-line">A barn café whose light follows your time of day.</span>
+            </a>
+          </li>
+          <li class="tile" style="--i:5">
+            <a href="https://fahimalamwork.github.io/primecookie/" target="_blank" rel="noopener">
+              <img src="assets/shots/prime-cookie.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" />
+              <span class="tile-cap"><span class="tile-no">06</span><span class="tile-name">Primé Cookie</span><span class="tile-tag">Client</span></span>
+              <span class="tile-line">A bakery site you can take a bite out of.</span>
+            </a>
+          </li>
+          <li class="tile" style="--i:6">
+            <a href="https://tether-us.vercel.app" target="_blank" rel="noopener">
+              <img src="assets/shots/tether.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" />
+              <span class="tile-cap"><span class="tile-no">07</span><span class="tile-name">Tether</span><span class="tile-tag">App</span></span>
+              <span class="tile-line">A private little app for couples.</span>
+            </a>
+          </li>
+          <li class="tile" style="--i:7">
+            <a href="https://upliftdigitalpartners.com" target="_blank" rel="noopener">
+              <img src="assets/shots/uplift.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" />
+              <span class="tile-cap"><span class="tile-no">08</span><span class="tile-name">Uplift Digital Partners</span><span class="tile-tag">Studio</span></span>
+              <span class="tile-line">My web studio for local small businesses.</span>
+            </a>
+          </li>
+          <li class="tile" style="--i:8">
+            <a href="https://mozumderbd.net" target="_blank" rel="noopener">
+              <img src="assets/shots/mozumder.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" />
+              <span class="tile-cap"><span class="tile-no">09</span><span class="tile-name">Mozumder</span><span class="tile-tag">Client</span></span>
+              <span class="tile-line">A logistics company, told like a short film.</span>
+            </a>
+          </li>
+          <li class="tile" style="--i:9">
+            <a href="https://sharifadornment.com" target="_blank" rel="noopener">
+              <img src="assets/shots/sharif-adornment.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" />
+              <span class="tile-cap"><span class="tile-no">10</span><span class="tile-name">Sharif Adornment</span><span class="tile-tag">Client</span></span>
+              <span class="tile-line">A jewelry shop in Queens, now online.</span>
+            </a>
+          </li>
+          <li class="tile" style="--i:10">
+            <a href="https://livegrid.onrender.com" target="_blank" rel="noopener">
+              <img src="assets/shots/livegrid.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" />
+              <span class="tile-cap"><span class="tile-no">11</span><span class="tile-name">LiveGrid</span><span class="tile-tag">App</span></span>
+              <span class="tile-line">Live football stats and match numbers. First load can take a minute.</span>
+            </a>
+          </li>
+          <li class="tile" style="--i:11">
+            <a href="https://maria-closet.vercel.app" target="_blank" rel="noopener">
+              <img src="assets/shots/maria-closet.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" />
+              <span class="tile-cap"><span class="tile-no">12</span><span class="tile-name">Maria’s Closet</span><span class="tile-tag">Client</span></span>
+              <span class="tile-line">Rent South Asian outfits for the big day.</span>
+            </a>
+          </li>
+          <li class="tile" style="--i:12">
+            <a href="https://seamsofsafa.vercel.app" target="_blank" rel="noopener">
+              <img src="assets/shots/seams-of-safa.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" />
+              <span class="tile-cap"><span class="tile-no">13</span><span class="tile-name">Seams of Safa</span><span class="tile-tag">Client</span></span>
+              <span class="tile-line">An online shop for a clothing label.</span>
+            </a>
+          </li>
+        </ol>
+        <p class="next-up">In the works: <a href="lab/#okdoc">OkDoc</a>, which doctors near me take my insurance? · <a href="lab/#livescanner">LiveScanner</a>, live air-traffic and scanner radio in your car.</p>
+      </div>
+    </section>
+
+    <!-- About -->
     <section id="about" class="section">
       <div class="wrap section-inner about">
         <div class="about-side">
-          <p class="section-label">01 — About</p>
+          <p class="section-label">02 — About</p>
           <img src="assets/headshot.jpg" alt="Portrait of Fahim Alam" width="220" height="260" loading="lazy" />
         </div>
         <div class="about-main">
-          <h2 class="section-title">Nearly five years in enterprise delivery — QA by training, migrations by trade.</h2>
+          <h2 class="section-title">QA by training, migrations by trade.</h2>
           <div class="prose-grid">
-            <p>Today I work between Customer Success and Engineering at <strong>Tranquility Inc.</strong>, whose AI platform, TimePilot, serves police, sheriff, prosecutor and public-safety agencies. I own tenant onboarding, cloud data migration and sync, release regression and production triage on a multi-tenant, CJIS-sensitive platform, moving terabyte-scale data across AWS, Microsoft 365 and Google Workspace with zero data loss.</p>
-            <p>Before that I spent more than four years at <strong>Hitachi Solutions</strong>, promoted from SDET to Senior SDET to Senior Consultant. I led QA on enterprise Microsoft Dynamics 365 projects, migrated a BDD framework from SpecFlow to Reqnroll, architected a hybrid Playwright and .NET 9 framework, and built 300+ Leapwork regression tests that cut manual effort by 60% and release cycle time by 30%.</p>
-            <p>Outside the day job I build and ship full-stack apps. That includes <strong>BandarTrade</strong>, a live AI-assisted freight quoting platform built for Bangladesh, and <strong>Uplift Digital Partners</strong>, a web agency I co-founded for local small businesses.</p>
-            <p>Away from the keyboard, I'm a photographer — the same eye that notices a misaligned button in a UI tends to notice the light at the end of a long avenue.</p>
+            <p>At <strong>Tranquility</strong> I sit between Customer Success and Engineering. I set up police and public-safety agencies on an AI platform and move their files across AWS, Microsoft 365 and Google Workspace, carefully enough that nothing goes missing.</p>
+            <p>Before that I spent four years at <strong>Hitachi Solutions</strong> breaking software on purpose, going from SDET to Senior Consultant. After hours I build apps, run a small web studio, and take photos of long avenues.</p>
           </div>
-
-          <dl class="skills" aria-label="Skills">
-            <div class="skill-row"><dt>Languages</dt><dd>Python, TypeScript, JavaScript (Node.js), C#, Java, SQL, Bash, HTML, CSS</dd></div>
-            <div class="skill-row"><dt>AWS</dt><dd>S3 (versioning, lifecycle), EC2, ECS, SQS, EventBridge, DynamoDB, Textract, IAM / SSO, KMS, Secrets Manager, SSM Session Manager, AWS CLI</dd></div>
-            <div class="skill-row"><dt>Microsoft &amp; Google</dt><dd>Microsoft Graph API, SharePoint / OneDrive, Entra ID, Azure Functions, Google Drive API, service accounts, domain-wide delegation, Google Workspace admin</dd></div>
-            <div class="skill-row"><dt>Web &amp; backend</dt><dd>React, Next.js, Tailwind CSS, .NET 8/9 Web API, Entity Framework Core, REST APIs, PWAs</dd></div>
-            <div class="skill-row"><dt>DevOps</dt><dd>GitLab CI/CD, Azure DevOps, GitHub Actions, Jenkins, Git, Docker, Pulumi, rclone, Vercel, Render, GitHub Pages, custom DNS</dd></div>
-            <div class="skill-row"><dt>Data</dt><dd>Microsoft SQL Server, Oracle, Supabase (Postgres), DynamoDB</dd></div>
-            <div class="skill-row"><dt>AI &amp; LLMs</dt><dd>Claude Code, Cursor, Anthropic Claude, OpenAI API, Groq API, LLM answer-quality evaluation, prompt engineering</dd></div>
-            <div class="skill-row"><dt>Quality</dt><dd>Playwright, Selenium, Leapwork, Reqnroll, SpecFlow, Cucumber, Jira Xray, Postman, Rest-Assured, BDD</dd></div>
-            <div class="skill-row"><dt>Platforms &amp; tools</dt><dd>Android (Kotlin, Jetpack Compose), Microsoft Dynamics 365, Jira (JQL, dashboards), Confluence, HubSpot, Intercom</dd></div>
-          </dl>
+          <details class="tools">
+            <summary>Tools I use <span class="count">9 groups</span></summary>
+            <dl class="skills" aria-label="Skills">
+              <div class="skill-row"><dt>Languages</dt><dd>Python, TypeScript, JavaScript (Node.js), C#, Java, SQL, Bash, HTML, CSS</dd></div>
+              <div class="skill-row"><dt>AWS</dt><dd>S3 (versioning, lifecycle), EC2, ECS, SQS, EventBridge, DynamoDB, Textract, IAM / SSO, KMS, Secrets Manager, SSM Session Manager, AWS CLI</dd></div>
+              <div class="skill-row"><dt>Microsoft &amp; Google</dt><dd>Microsoft Graph API, SharePoint / OneDrive, Entra ID, Azure Functions, Google Drive API, service accounts, domain-wide delegation, Google Workspace admin</dd></div>
+              <div class="skill-row"><dt>Web &amp; backend</dt><dd>React, Next.js, Tailwind CSS, .NET 8/9 Web API, Entity Framework Core, REST APIs, PWAs</dd></div>
+              <div class="skill-row"><dt>DevOps</dt><dd>GitLab CI/CD, Azure DevOps, GitHub Actions, Jenkins, Git, Docker, Pulumi, rclone, Vercel, Render, GitHub Pages, custom DNS</dd></div>
+              <div class="skill-row"><dt>Data</dt><dd>Microsoft SQL Server, Oracle, Supabase (Postgres), DynamoDB</dd></div>
+              <div class="skill-row"><dt>AI &amp; LLMs</dt><dd>Claude Code, Cursor, Anthropic Claude, OpenAI API, Groq API, LLM answer-quality evaluation, prompt engineering</dd></div>
+              <div class="skill-row"><dt>Quality</dt><dd>Playwright, Selenium, Leapwork, Reqnroll, SpecFlow, Cucumber, Jira Xray, Postman, Rest-Assured, BDD</dd></div>
+              <div class="skill-row"><dt>Platforms &amp; tools</dt><dd>Android (Kotlin, Jetpack Compose), Microsoft Dynamics 365, Jira (JQL, dashboards), Confluence, HubSpot, Intercom</dd></div>
+            </dl>
+          </details>
         </div>
       </div>
     </section>
@@ -118,7 +232,7 @@
     <section id="experience" class="section alt">
       <div class="wrap section-inner">
         <div class="section-head">
-          <p class="section-label">02 — Experience</p>
+          <p class="section-label">03 — Experience</p>
           <button class="expand-all" type="button" aria-pressed="false">Expand all +</button>
         </div>
 
@@ -226,83 +340,12 @@
       </div>
     </section>
 
-    <!-- Projects -->
-    <section id="projects" class="section">
-      <div class="wrap section-inner">
-        <div class="section-head">
-          <div>
-            <p class="section-label" style="margin-bottom: 20px">03 — Projects</p>
-            <h2 class="section-title">Things I've built and shipped.</h2>
-            <p class="projects-intro">A live freight platform, a web agency and its client sites, and the side projects I've shipped along the way.</p>
-          </div>
-          <a class="underline-link" href="lab/">All 15 in the Lab →</a>
-        </div>
-
-        <div class="featured">
-          <article class="card">
-            <a href="https://bandartrade.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/shots/bandartrade.jpg" alt="" width="1200" height="750" loading="lazy" /></a>
-            <div class="card-body">
-              <div class="card-meta"><span>FOUNDER · FEB 2026 — PRESENT</span><span>bandartrade.com ↗</span></div>
-              <h3><a href="https://bandartrade.com" target="_blank" rel="noopener">BandarTrade</a></h3>
-              <p>A live AI-assisted freight quoting and port trading platform built for Bangladesh, evolved from two earlier prototypes (Smart Quoting Engine and Vela). Its quoting engine turns unstructured rate requests such as "2x 40ft containers, Shanghai to Chittagong" into priced quotes: an LLM extracts origin, destination, container size and quantity, then carrier rates, trucking costs and client markups are applied.</p>
-              <p>It handles hallucinated ports, missing route rates and USD-to-BDT conversion. The React UI covers quote review and approval with an English/Bangla toggle, audit log, user management and a chat assistant; quote logic is covered by Reqnroll BDD API tests and Playwright E2E tests.</p>
-              <p class="stack">.NET 8 · EF Core · SQL Server · React · TypeScript · OpenAI API · Playwright · Reqnroll</p>
-            </div>
-          </article>
-
-          <article class="card">
-            <a href="https://upliftdigitalpartners.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/shots/uplift.jpg" alt="" width="1200" height="750" loading="lazy" /></a>
-            <div class="card-body">
-              <div class="card-meta"><span>CO-FOUNDER &amp; TECH LEAD · NOV 2025 — PRESENT</span><span>upliftdigitalpartners.com ↗</span></div>
-              <h3><a href="https://upliftdigitalpartners.com" target="_blank" rel="noopener">Uplift Digital Partners</a></h3>
-              <p>A web agency that builds and modernizes websites and apps for local small businesses. I built and launched the company site with a custom domain, DNS migration and HTTPS, plus a conversational booking assistant that sends owner and client confirmations through EmailJS and creates one-click Google Calendar invites with Meet links.</p>
-              <ul class="clients" aria-label="Client websites">
-                <li><a href="https://sharifadornment.com" target="_blank" rel="noopener">Sharif Adornment</a> — jewelry boutique in Queens, NY: searchable collections, full-screen zoom, rental details.</li>
-                <li><a href="https://hololandbd.com" target="_blank" rel="noopener">Hololand</a> — clothing brand in Bangladesh: 3D lookbook and a bilingual AI stylist.</li>
-                <li><a href="https://mozumderbd.net" target="_blank" rel="noopener">Mozumder</a> — logistics company in Chattogram: scroll-driven film and 3D network map.</li>
-                <li><a href="https://maria-closet.vercel.app" target="_blank" rel="noopener">Maria's Closet</a> — rental storefront for South Asian outfits with a 3D garment carousel.</li>
-                <li><a href="https://seamsofsafa.vercel.app" target="_blank" rel="noopener">Seams of Safa</a> — Next.js storefront with Sanity CMS, translations and Groq AI.</li>
-                <li><a href="https://fahimalamwork.github.io/primecookie/" target="_blank" rel="noopener">Primé Cookie</a> — bakery site with an interactive "take a bite" hero.</li>
-                <li><a href="https://upliftdigitalpartners.github.io/GreyCafe/" target="_blank" rel="noopener">GREY Cafe</a> — women-owned cafe in Flushing, NY, with a live open/closed indicator.</li>
-              </ul>
-              <p class="stack">HTML · CSS · JavaScript · EmailJS · GitHub Pages · Next.js · Three.js</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="index-groups" aria-label="More projects">
-          <section class="index-group">
-            <h3 class="index-heading">Products</h3>
-            <ol class="index">
-              <li class="index-row"><a class="index-main" href="https://animafy-ai.vercel.app" target="_blank" rel="noopener"><span class="index-no">03</span><img class="index-thumb" src="assets/shots/anima-fy.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" /><span class="index-name">Anima-Fy</span><span class="index-line">Audit planning for any U.S. public company from free SEC EDGAR data, with XBRL benchmarks, Excel workpapers and an AI planning memo.</span><span class="index-meta">React · Express · XBRL ↗</span></a><a class="index-lab" href="lab/#anima-fy" aria-label="Anima-Fy in the Lab">Lab →</a></li>
-              <li class="index-row"><a class="index-main" href="https://tether-us.vercel.app" target="_blank" rel="noopener"><span class="index-no">04</span><img class="index-thumb" src="assets/shots/tether.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" /><span class="index-name">Tether</span><span class="index-line">A web app for couples — product, UI/UX, brand identity and front-end state, designed and shipped end to end.</span><span class="index-meta">Vercel ↗</span></a><a class="index-lab" href="lab/#tether" aria-label="Tether in the Lab">Lab →</a></li>
-              <li class="index-row"><a class="index-main" href="https://livegrid.onrender.com" target="_blank" rel="noopener"><span class="index-no">05</span><img class="index-thumb" src="assets/shots/livegrid.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" /><span class="index-name">LiveGrid</span><span class="index-line">Real-time football statistics, historical scoring records and match analytics, with the data pipelines behind them. <span class="index-note">Free hosting: the first load can take up to a minute.</span></span><span class="index-meta">Render ↗</span></a><a class="index-lab" href="lab/#livegrid" aria-label="LiveGrid in the Lab">Lab →</a></li>
-              <li class="index-row"><a class="index-main" href="lab/#livescanner"><span class="index-no">06</span><span class="index-thumb index-blank" aria-hidden="true">Android</span><span class="index-name">LiveScanner</span><span class="index-line">A native Android and Android Auto app streaming 50+ live ATC and police, fire and EMS scanner feeds, sorted by distance.</span><span class="index-meta">Android app · Details →</span></a></li>
-            </ol>
-          </section>
-          <section class="index-group">
-            <h3 class="index-heading">Games &amp; experiments</h3>
-            <ol class="index">
-              <li class="index-row"><a class="index-main" href="https://three-js-brainstorm.vercel.app" target="_blank" rel="noopener"><span class="index-no">07</span><img class="index-thumb" src="assets/shots/night-walker.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" /><span class="index-name">Night Walker NYC</span><span class="index-line">A cel-shaded browser game set in New York — every street, crowd and sound generated in code, with a day-to-night cycle and subway travel. <span class="index-note">Plays on desktop and phone.</span></span><span class="index-meta">Three.js · Vite ↗</span></a><a class="index-lab" href="lab/#night-walker" aria-label="Night Walker NYC in the Lab">Lab →</a></li>
-              <li class="index-row"><a class="index-main" href="https://www.nearcoffee.space" target="_blank" rel="noopener"><span class="index-no">08</span><img class="index-thumb" src="assets/shots/near-coffee.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async" /><span class="index-name">NearCoffee</span><span class="index-line">A cafe concept you walk into from a browser tab: a converted barn below the Tetons, lit to the visitor's local time.</span><span class="index-meta">Vite · Vercel ↗</span></a><a class="index-lab" href="lab/#near-coffee" aria-label="NearCoffee in the Lab">Lab →</a></li>
-            </ol>
-          </section>
-          <section class="index-group">
-            <h3 class="index-heading">In development</h3>
-            <ol class="index">
-              <li class="index-row"><a class="index-main" href="lab/#okdoc"><span class="index-no">09</span><span class="index-thumb index-blank" aria-hidden="true">In dev</span><span class="index-name">OkDoc</span><span class="index-line">Which doctors near me take my insurance? Syncs CMS provider-directory FHIR APIs and the NPI Registry, starting with Medicare Advantage in NYC.</span><span class="index-meta">In development · Details →</span></a></li>
-            </ol>
-          </section>
-        </div>
-      </div>
-    </section>
-
     <!-- Contact -->
     <section id="contact" class="section contact">
       <div class="wrap section-inner">
         <p class="section-label">04 — Contact</p>
-        <h2>Got a migration,<br />or something to build?</h2>
-        <p class="contact-lede">I'm based in Charlotte and always up for a conversation about cloud data migration, AI SaaS operations, or a project you want built. Email is the fastest way to reach me.</p>
+        <h2>Want to add<br />an item?</h2>
+        <p class="contact-lede">I'm in Charlotte and happy to talk about moving data, AI software, or something you want built. Email is quickest.</p>
         <a class="big-mail" href="mailto:fahimalam.work@gmail.com">fahimalam.work@gmail.com</a>
         <div class="contact-links">
           <a href="https://www.linkedin.com/in/fahimalamwork/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -315,5 +358,6 @@
   </main>
 
   <script src="main.js" defer></script>
+  <script type="module" src="assets/js/receipt3d.js"></script>
 </body>
 </html>

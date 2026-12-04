@@ -14,17 +14,28 @@ python3 -m http.server 4000
 ## Design
 
 "Ledger": chalk ground (`#f3f3ef`), graphite ink (`#111111`), one signal-orange accent (`#e5481b`, `#b83a12` for text).
-Space Grotesk for display, Inter for body, JetBrains Mono for labels. Motion is limited to a one-time count-up on the
-hero manifest, section rules drawing in on first view, and small hover lifts — all disabled under `prefers-reduced-motion`.
+Space Grotesk for display, Inter for body, JetBrains Mono for labels.
+
+Two 3D pieces, built with three.js on its WebGPU renderer (it falls back to WebGL 2 by itself where WebGPU isn't available):
+
+- Home: the "itemized" receipt prints out of a slot, curls at the end and leans toward the pointer.
+- Lab (wider than 760px): the contact sheet is a table of prints that are dealt in, lift on hover and focus, and slide off when filtered.
+
+Both load after the page has painted, and both sit on top of real HTML (the receipt text, the frame buttons), so the page
+works and reads the same without them. They are skipped under `prefers-reduced-motion`, with Save-Data on, or without WebGL,
+and the HTML version shows instead. Other motion: section rules draw in, project tiles fade up once, small hover lifts.
 
 ## Structure
 
-- `index.html` — main page: hero + migration manifest, about + skills, experience, projects, contact
+- `index.html` — main page: receipt hero, project tiles ("Line items"), about + tools, experience, contact
 - `styles.css` — styles for the main page (tokens at the top)
-- `main.js` — mobile menu, experience expand/collapse all, section-rule reveal, manifest count-up
+- `main.js` — mobile menu, experience expand/collapse all, section-rule and tile reveal
+- `assets/js/receipt3d.js` — the 3D receipt; reads its lines from the HTML receipt in `index.html`
+- `assets/js/three.webgpu.min.js` — three.js r187 (MIT), trimmed to the parts used, shared by both 3D pieces
 - `lab/` — the Lab: all 15 projects as a contact sheet with filters and a detail loupe
   - `lab/lab.js` — the `PROJECTS` array at the top holds every frame; rendering, filters, arrow-key stepping, `#id` deep links
   - `lab/styles.css` — Lab styles
+  - `lab/table3d.js` — the 3D table of prints; places the real frame buttons over each print
 - `assets/shots/` — one 1200×750 screenshot per live project, named by its Lab `id`; used on the project cards and Lab frames
 - `assets/` — headshot and résumé PDF
 - `assets/og-home.jpg`, `assets/og-lab.jpg` — 1200×630 link-preview cards used by the `og:image` / `twitter:image` tags

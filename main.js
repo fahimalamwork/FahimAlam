@@ -1,4 +1,5 @@
 // ganjaam.com — mobile menu, experience expand/collapse, and the small amount of motion.
+// The 3D receipt lives in assets/js/receipt3d.js.
 (() => {
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -35,7 +36,7 @@
   }
 
   // Section rules draw in on first view
-  const sections = document.querySelectorAll('.section');
+  const sections = document.querySelectorAll('.section, .tiles');
   if (reduce || !('IntersectionObserver' in window)) {
     sections.forEach((s) => s.classList.add('is-seen'));
   } else {
@@ -47,30 +48,4 @@
     sections.forEach((s) => io.observe(s));
   }
 
-  // Manifest counts up once
-  const manifest = document.querySelector('.manifest');
-  if (manifest) {
-    const counters = [...manifest.querySelectorAll('[data-count]')];
-    const fmt = (el, v) => {
-      const d = Number(el.dataset.decimals || 0);
-      el.textContent = v.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
-    };
-    if (reduce) {
-      manifest.classList.add('is-run');
-    } else {
-      counters.forEach((el) => fmt(el, 0));
-      requestAnimationFrame(() => {
-        manifest.classList.add('is-run');
-        const start = performance.now();
-        const dur = 900;
-        const tick = (now) => {
-          const t = Math.min(1, (now - start) / dur);
-          const k = 1 - Math.pow(1 - t, 3);
-          counters.forEach((el) => fmt(el, Number(el.dataset.count) * k));
-          if (t < 1) requestAnimationFrame(tick);
-        };
-        requestAnimationFrame(tick);
-      });
-    }
-  }
 })();
