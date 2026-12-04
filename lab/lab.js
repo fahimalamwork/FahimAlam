@@ -196,6 +196,7 @@ function render() {
   } else {
     open.hidden = true; open.removeAttribute('href'); status.hidden = false; status.textContent = p.status;
   }
+  document.dispatchEvent(new CustomEvent('lab:render', { detail: { current, filter } }));
 }
 
 // On phones the loupe is a sheet that slides up over the contact sheet.
@@ -246,6 +247,9 @@ document.addEventListener('keydown', (e) => {
     window.open(PROJECTS[current].url, '_blank', 'noopener');
   }
 });
+
+// For the 3D table (table3d.js): read-only access to the projects and the current state.
+window.LAB = { PROJECTS, shotSrc, matches, get current() { return current; } };
 
 const fromHash = PROJECTS.findIndex((p) => `#${p.id}` === location.hash);
 select(fromHash >= 0 ? fromHash : 0, { push: false });
