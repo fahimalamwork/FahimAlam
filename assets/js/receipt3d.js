@@ -167,13 +167,17 @@ async function start() {
 
   // Size and framing
   let vw = 0, vh = 0;
+  const AGAIN = 44;                       // room under the canvas for "Print again"
+  const needH = H + 50, needW = W + 60;  // the slot plus the full receipt, with a little air
   function resize() {
     const r = stage.getBoundingClientRect();
-    vw = Math.max(1, Math.round(r.width)); vh = Math.max(1, Math.round(r.height));
+    vw = Math.max(1, Math.round(r.width));
+    // On narrow screens size the stage to the receipt, so there's no empty band above or below it.
+    if (matchMedia('(max-width: 860px)').matches) stage.style.height = Math.round(vw * needH / needW) + AGAIN + 'px';
+    else stage.style.height = '';
+    vh = Math.max(1, Math.round(stage.getBoundingClientRect().height) - AGAIN);
     renderer.setSize(vw, vh, false);
     camera.aspect = vw / vh;
-    // Fit the slot plus the full receipt into view with a little air.
-    const needH = H + 70, needW = W + 90;
     const tan = Math.tan(T.MathUtils.degToRad(camera.fov / 2));
     camera.position.set(0, -H / 2 + 8, Math.max(needH / 2 / tan, needW / 2 / tan / camera.aspect));
     camera.lookAt(0, -H / 2 + 8, 0);
